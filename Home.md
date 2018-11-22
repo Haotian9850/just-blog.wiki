@@ -6,8 +6,8 @@ To get started, first install node.js and npm.
 1. Download the Windows installer from [nodejs.org](https://nodejs.org/en/)
 2. Run the `.msi` installer
 3. To verify installation, use `node -v` in Powershell to test node.js, and `npm -v` to test npm
-### Linux
-1. (Debian) run `sudo apt install nodejs` to install node.js
+### Linux (Debian)
+1. Run `sudo apt install nodejs` to install node.js
 2. Run `sudo apt install npm` to install npm
 3. To verify installation, use `node -v` in command prompt to test node.js, and `npm -v` to test npm
 
